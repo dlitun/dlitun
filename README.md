@@ -31,10 +31,11 @@
 
 ## Дизайн-система Rubetek
 
-С нуля создал в Figma дизайн-систему Rubetek для iOS, Android и планшетов, включая библиотеку UI-компонентов. Сверстал несколько экранов на Jetpack Compose и помогал Android-команде Rubetek дорабатывать интерфейс.
+С нуля создал в Figma и внедрил дизайн-систему Rubetek для iOS, Android и планшетов. Собрал библиотеку UI-компонентов и обновил более 5 000 макетов. Сверстал несколько экранов на Jetpack Compose и помогал Android-команде дорабатывать интерфейс.
 
-<a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348">
-  <img src="assets/rubetek-design-system.webp" width="277" alt="Rubetek — дизайн-система для iOS, Android и планшетов. Открыть в Figma." />
-</a>
+<p>
+  <a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348"><img src="assets/rubetek-design-system.webp" width="222" alt="Rubetek — дизайн-система для iOS, Android и планшетов. Открыть в Figma." /></a>
+  <a href="https://figma.com/design/3LJ25jRr4STyJfWGk1MgVP/Rubetek--iOS---Android-?node-id=8816-326718"><img src="assets/rubetek-ios-android.webp" width="222" alt="Rubetek — макеты приложения для iOS и Android. Открыть в Figma." /></a>
+</p>
 
 [Дизайн-система в Figma](https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348) · [Макеты iOS и Android](https://figma.com/design/3LJ25jRr4STyJfWGk1MgVP/Rubetek--iOS---Android-?node-id=8816-326718)
