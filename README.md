@@ -16,8 +16,8 @@
 <table>
   <tbody>
     <tr>
-      <td align="center"><img src="assets/miratrack-analytics.gif" width="172" alt="Переключение графиков на экране аналитики MiraTrack" /></td>
-      <td align="center"><img src="assets/miratrack-onboarding.gif" width="172" alt="Последовательный выбор длины цикла и длительности менструации" /></td>
+      <td align="center"><img src="assets/miratrack-analytics.gif" width="144" alt="Переключение графиков на экране аналитики MiraTrack" /></td>
+      <td align="center"><img src="assets/miratrack-onboarding.gif" width="144" alt="Последовательный выбор длины цикла и длительности менструации" /></td>
     </tr>
     <tr>
       <td align="center">Экран аналитики</td>
