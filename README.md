@@ -33,7 +33,7 @@
 
 С нуля создал в Figma дизайн-систему Rubetek для iOS, Android и планшетов, включая библиотеку UI-компонентов.
 
-Реализовал интерфейсы нескольких сложных экранов на Jetpack Compose и помогал Android-команде Rubetek дорабатывать интерфейсы.
+Сверстал несколько сложных экранов на Jetpack Compose и помогал Android-команде Rubetek дорабатывать интерфейс.
 
 <a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348">
   <img src="assets/rubetek-design-system.webp" width="277" alt="Rubetek — дизайн-система для iOS, Android и планшетов. Открыть в Figma." />
