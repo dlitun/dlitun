@@ -6,7 +6,7 @@
 
 ## Опыт Android-разработки
 
-**MiraTrack** — Android-приложение для отслеживания цикла. Участвовал в разработке в составе команды.
+**MiraTrack** - Android-приложение для отслеживания цикла. Участвовал в разработке в составе команды.
 
 - **Экран аналитики.** Реализовал четыре графика, подключил данные активного профиля из Room и добавил автоматические тесты.
 - **Расписание приёма лекарств.** Реализовал репозиторий и сценарии работы с расписанием. Добавил валидацию и сохранение лекарства вместе с расписанием в одной транзакции Room.
@@ -24,10 +24,10 @@
 
 ![Kotlin, Android Studio, Git, GitHub Actions и Figma](https://skillicons.dev/icons?i=kotlin,androidstudio,git,githubactions,figma&theme=light)
 
-- **Android и UI** — Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
-- **Архитектура и асинхронность** — MVVM, ViewModel, Coroutines, Flow, Hilt.
-- **Сеть и хранение** — Retrofit, Room, DataStore.
-- **Разработка** — Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
+- **Android и UI** - Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
+- **Архитектура и асинхронность** - MVVM, ViewModel, Coroutines, Flow, Hilt.
+- **Сеть и хранение** - Retrofit, Room, DataStore.
+- **Разработка** - Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
 
 ## Продуктовый дизайн в Rubetek
 
@@ -36,8 +36,8 @@
 <table>
   <tbody>
     <tr>
-      <td><a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348"><img src="assets/rubetek-design-system.webp" width="222" alt="Rubetek — дизайн-система для iOS, Android и планшетов. Открыть в Figma." /></a></td>
-      <td><a href="https://figma.com/design/3LJ25jRr4STyJfWGk1MgVP/Rubetek--iOS---Android-?node-id=8816-326718"><img src="assets/rubetek-ios-android.webp" width="222" alt="Rubetek — макеты приложения для iOS и Android. Открыть в Figma." /></a></td>
+      <td><a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348"><img src="assets/rubetek-design-system.webp" width="222" alt="Rubetek - дизайн-система для iOS, Android и планшетов. Открыть в Figma." /></a></td>
+      <td><a href="https://figma.com/design/3LJ25jRr4STyJfWGk1MgVP/Rubetek--iOS---Android-?node-id=8816-326718"><img src="assets/rubetek-ios-android.webp" width="222" alt="Rubetek - макеты приложения для iOS и Android. Открыть в Figma." /></a></td>
     </tr>
     <tr>
       <td align="center"><strong><a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348">Дизайн-система в Figma</a></strong></td>
