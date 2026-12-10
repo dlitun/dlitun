@@ -1,14 +1,19 @@
-# Дмитрий Литун
+# Привет, я Дмитрий Литун
 
-Разрабатываю Android-приложения на **Kotlin** и **Jetpack Compose**. Опыт продуктового дизайна помогает мне прорабатывать пользовательские сценарии и состояния интерфейса.
+**Android-разработчик на Kotlin**
 
-## Проекты
+У меня есть опыт продуктового дизайна. В разработке он помогает мне продумывать пользовательские сценарии и состояния экранов.
 
-### [RecipeComposeApp](https://github.com/dlitun/RecipeComposeApp)
+## Что умею
 
-Учебное Android-приложение с каталогом рецептов, избранным и пересчётом ингредиентов для выбранного числа порций. Категории и списки рецептов загружаются через Retrofit и кэшируются в Room.
+- Создаю экраны на Jetpack Compose и XML, настраиваю навигацию и управляю состоянием интерфейса.
+- Подключаю REST API, сохраняю и кэширую данные локально, обрабатываю состояния загрузки и ошибки.
+- Разделяю логику интерфейса и работу с данными с помощью ViewModel и репозиториев.
+- Пишу модульные, интеграционные и UI-тесты, использую GitHub Actions для сборки и проверок.
 
-[Демо](https://github.com/dlitun/RecipeComposeApp#-демонстрация) · [Поток данных](https://github.com/dlitun/RecipeComposeApp#как-данные-доходят-до-экрана) · [Тесты и CI](https://github.com/dlitun/RecipeComposeApp#тесты-и-ci)
+## Стек и инструменты
 
-- **[RecipeXMLApp](https://github.com/dlitun/RecipeXMLApp)** — каталог рецептов на Kotlin с XML-вёрсткой, фрагментами и навигацией.
-- **[KotlinTelegramBot](https://github.com/dlitun/KotlinTelegramBot)** — учебный Telegram-бот для изучения английских слов на Kotlin.
+- **Android и UI** — Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
+- **Архитектура и асинхронность** — MVVM, ViewModel, Coroutines, Flow, Hilt.
+- **Сеть и хранение** — Retrofit, Room, DataStore.
+- **Разработка** — Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
