@@ -1,4 +1,4 @@
-# Привет, я Дмитрий Литун
+# Дмитрий Литун
 
 **Android-разработчик на Kotlin**
 
@@ -12,6 +12,8 @@
 - Пишу модульные, интеграционные и UI-тесты, использую GitHub Actions для сборки и проверок.
 
 ## Стек и инструменты
+
+![Kotlin, Android Studio, Git, GitHub Actions и Figma](https://skillicons.dev/icons?i=kotlin,androidstudio,git,githubactions,figma&theme=light)
 
 - **Android и UI** — Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
 - **Архитектура и асинхронность** — MVVM, ViewModel, Coroutines, Flow, Hilt.
