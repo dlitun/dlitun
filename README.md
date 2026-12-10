@@ -24,6 +24,8 @@
 
 ![Kotlin, Jetpack Compose, Android Studio, Gradle, Git, GitHub Actions и Figma](https://go-skill-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,androidstudio,gradle,git,githubactions,figma&theme=light)
 
+![Room](https://img.shields.io/badge/Room-334155?style=flat-square) ![Retrofit](https://img.shields.io/badge/Retrofit-334155?style=flat-square) ![Hilt](https://img.shields.io/badge/Hilt-334155?style=flat-square)
+
 - **Android и UI** - Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
 - **Архитектура и асинхронность** - MVVM, ViewModel, Coroutines, Flow, Hilt.
 - **Сеть и хранение** - Retrofit, Room, DataStore.
