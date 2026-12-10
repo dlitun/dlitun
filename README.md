@@ -1,16 +1,14 @@
-## Hi there 👋
+# Дмитрий Литун
 
-<!--
-**dlitun/dlitun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю Android-приложения на **Kotlin** и **Jetpack Compose**. Опыт продуктового дизайна помогает мне прорабатывать пользовательские сценарии и состояния интерфейса.
 
-Here are some ideas to get you started:
+## Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [RecipeComposeApp](https://github.com/dlitun/RecipeComposeApp)
+
+Учебное Android-приложение с каталогом рецептов, избранным и пересчётом ингредиентов для выбранного числа порций. Категории и списки рецептов загружаются через Retrofit и кэшируются в Room.
+
+[Демо](https://github.com/dlitun/RecipeComposeApp#-демонстрация) · [Поток данных](https://github.com/dlitun/RecipeComposeApp#как-данные-доходят-до-экрана) · [Тесты и CI](https://github.com/dlitun/RecipeComposeApp#тесты-и-ci)
+
+- **[RecipeXMLApp](https://github.com/dlitun/RecipeXMLApp)** — каталог рецептов на Kotlin с XML-вёрсткой, фрагментами и навигацией.
+- **[KotlinTelegramBot](https://github.com/dlitun/KotlinTelegramBot)** — учебный Telegram-бот для изучения английских слов на Kotlin.
