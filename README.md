@@ -29,7 +29,7 @@
 - **Сеть и хранение** — Retrofit, Room, DataStore.
 - **Разработка** — Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
 
-## Rubetek — продуктовый дизайн и Android
+## Продуктовый дизайн в Rubetek
 
 С нуля создал в Figma и внедрил дизайн-систему Rubetek для iOS, Android и планшетов. Собрал библиотеку UI-компонентов и обновил более 5 000 макетов. Сверстал несколько экранов на Jetpack Compose и помогал Android-команде дорабатывать интерфейс.
 
