@@ -1,4 +1,4 @@
-# Дмитрий Литун
+# Дмитрий Литун | Android Developer
 
 **Android-разработчик на Kotlin**
 
