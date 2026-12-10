@@ -19,3 +19,13 @@
 - **Архитектура и асинхронность** — MVVM, ViewModel, Coroutines, Flow, Hilt.
 - **Сеть и хранение** — Retrofit, Room, DataStore.
 - **Разработка** — Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
+
+## Дизайн-система Rubetek
+
+С нуля создал в Figma дизайн-систему Rubetek для iOS, Android и планшетов, включая библиотеку UI-компонентов.
+
+<a href="https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348">
+  <img src="assets/rubetek-design-system.webp" width="432" alt="Rubetek — дизайн-система для iOS, Android и планшетов. Открыть в Figma." />
+</a>
+
+[Дизайн-система в Figma](https://www.figma.com/design/XqCrpLzUdok6Hyiafm3eTM/Design-System?node-id=418-47348) · [Макеты iOS и Android](https://figma.com/design/3LJ25jRr4STyJfWGk1MgVP/Rubetek--iOS---Android-?node-id=8816-326718)
