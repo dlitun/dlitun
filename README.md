@@ -22,7 +22,7 @@
 
 ## Стек и инструменты
 
-![Kotlin, Android Studio, Git, GitHub Actions и Figma](https://skillicons.dev/icons?i=kotlin,androidstudio,git,githubactions,figma&theme=light)
+![Kotlin, Jetpack Compose, Android Studio, Gradle, Git, GitHub Actions и Figma](https://go-skill-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,androidstudio,gradle,git,githubactions,figma&theme=light)
 
 - **Android и UI** - Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
 - **Архитектура и асинхронность** - MVVM, ViewModel, Coroutines, Flow, Hilt.
