@@ -13,6 +13,19 @@
 
 [Подробный кейс MiraTrack](https://miratrack-dlitun.vercel.app/) · [История публикации в Google Play](https://appsxray.com/app/com.woman.calendars)
 
+<table>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/miratrack-analytics.gif" width="172" alt="Переключение графиков на экране аналитики MiraTrack" /></td>
+      <td align="center"><img src="assets/miratrack-onboarding.gif" width="172" alt="Последовательный выбор длины цикла и длительности менструации" /></td>
+    </tr>
+    <tr>
+      <td align="center">Экран аналитики</td>
+      <td align="center">Настройка цикла в онбординге</td>
+    </tr>
+  </tbody>
+</table>
+
 ## Что умею
 
 - Создаю экраны на Jetpack Compose и XML, настраиваю навигацию и управляю состоянием интерфейса.
