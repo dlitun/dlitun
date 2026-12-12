@@ -2,6 +2,8 @@
 
 **Android-разработчик на Kotlin**
 
+![Profile views](https://komarev.com/ghpvc/?username=dlitun&color=334155&style=flat-square)
+
 У меня есть опыт продуктового дизайна. В разработке он помогает мне продумывать пользовательские сценарии и состояния экранов.
 
 ## Опыт Android-разработки
