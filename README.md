@@ -32,8 +32,8 @@
 
 - Создаю экраны на Jetpack Compose и XML, настраиваю навигацию и управляю состоянием интерфейса.
 - Подключаю REST API, сохраняю и кэширую данные локально, обрабатываю состояния загрузки и ошибки.
-- Разделяю логику интерфейса и работу с данными с помощью ViewModel и репозиториев.
-- Пишу модульные, интеграционные и UI-тесты, использую GitHub Actions для сборки и проверок.
+- В [RecipeComposeApp](https://github.com/dlitun/RecipeComposeApp) вынес работу с данными в репозиторий. [ViewModel](https://github.com/dlitun/RecipeComposeApp/blob/main/app/src/main/java/com/example/recipecomposeapp/features/categories/presentation/CategoriesViewModel.kt) передаёт экрану список категорий, состояние загрузки и ошибки через StateFlow.
+- Пишу модульные, интеграционные и UI-тесты. В [GitHub Actions](https://github.com/dlitun/RecipeComposeApp/actions/workflows/ci.yml) настроил запуск модульных тестов, Android Lint и сборку debug APK.
 
 ## Стек и инструменты
 
@@ -42,9 +42,10 @@
 ![Room](https://img.shields.io/badge/Room-334155?style=flat-square) ![Retrofit](https://img.shields.io/badge/Retrofit-334155?style=flat-square) ![Hilt](https://img.shields.io/badge/Hilt-334155?style=flat-square)
 
 - **Android и UI** - Kotlin, Android SDK, Jetpack Compose, Material 3, XML Layouts, Jetpack Navigation.
-- **Архитектура и асинхронность** - MVVM, ViewModel, Coroutines, Flow, Hilt.
+- **Архитектура** - MVVM, ViewModel, Repository Pattern, внедрение зависимостей через Hilt.
+- **Асинхронность** - Kotlin Coroutines, Flow, StateFlow.
 - **Сеть и хранение** - Retrofit, Room, DataStore.
-- **Разработка** - Android Studio, Gradle Kotlin DSL, Git, GitHub Actions.
+- **Разработка** - Android Studio, Gradle Kotlin DSL, Git, GitLab, GitHub Actions (CI).
 
 ## Продуктовый дизайн в Rubetek
 
