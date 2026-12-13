@@ -1,17 +1,15 @@
 # Дмитрий Литун | Android Developer
 
-**Android-разработчик на Kotlin**
-
 ![Profile views](https://komarev.com/ghpvc/?username=dlitun&color=334155&style=flat-square)
 
-У меня есть опыт продуктового дизайна. В разработке он помогает мне продумывать пользовательские сценарии и состояния экранов.
+Разрабатываю Android-приложения на Kotlin. Работая UX/UI-дизайнером в Rubetek, сверстал несколько экранов на Jetpack Compose и вместе с Android-командой дорабатывал интерфейс приложения.
 
 ## Опыт Android-разработки
 
-**MiraTrack** - Android-приложение для отслеживания цикла. Участвовал в разработке в рамках командной практики AndroidSprint.
+**MiraTrack** - Android-приложение для отслеживания цикла. Участвовал в разработке в рамках командной практики AndroidSprint с октября по декабрь 2026 года.
 
 - **Экран аналитики.** Реализовал четыре графика, подключил данные активного профиля из Room и добавил автоматические тесты.
-- **Расписание приёма лекарств.** Реализовал репозиторий и сценарии работы с расписанием. Добавил валидацию и сохранение лекарства вместе с расписанием в одной транзакции Room.
+- **Расписание приёма лекарств.** Реализовал на Kotlin расчёт времени следующего приёма с учётом дней недели, дат курса и часового пояса. В репозитории настроил сохранение лекарства и расписания в одной транзакции Room.
 
 [Подробный кейс MiraTrack](https://miratrack-dlitun.vercel.app/) · [История публикации в Google Play](https://appsxray.com/app/com.woman.calendars)
 
@@ -19,11 +17,11 @@
   <tbody>
     <tr>
       <td align="center"><img src="assets/miratrack-analytics.gif" width="144" alt="Переключение графиков на экране аналитики MiraTrack" /></td>
-      <td align="center"><img src="assets/miratrack-onboarding.gif" width="144" alt="Последовательный выбор длины цикла и длительности менструации" /></td>
+      <td align="center"><img src="assets/miratrack-schedule.gif" width="144" alt="Два скриншота MiraTrack с напоминаниями о лекарствах и выбором времени приёма" /></td>
     </tr>
     <tr>
       <td align="center">Экран аналитики</td>
-      <td align="center">Настройка цикла в онбординге</td>
+      <td align="center">Расписание лекарств</td>
     </tr>
   </tbody>
 </table>
@@ -32,7 +30,7 @@
 
 - Создаю экраны на Jetpack Compose и XML, настраиваю навигацию и управляю состоянием интерфейса.
 - Подключаю REST API, сохраняю и кэширую данные локально, обрабатываю состояния загрузки и ошибки.
-- В [RecipeComposeApp](https://github.com/dlitun/RecipeComposeApp) вынес работу с данными в репозиторий. [ViewModel](https://github.com/dlitun/RecipeComposeApp/blob/main/app/src/main/java/com/example/recipecomposeapp/features/categories/presentation/CategoriesViewModel.kt) передаёт экрану список категорий, состояние загрузки и ошибки через StateFlow.
+- В учебном проекте [RecipeComposeApp](https://github.com/dlitun/RecipeComposeApp) (март - октябрь 2026) вынес работу с данными в репозиторий. [ViewModel](https://github.com/dlitun/RecipeComposeApp/blob/main/app/src/main/java/com/example/recipecomposeapp/features/categories/presentation/CategoriesViewModel.kt) передаёт экрану список категорий, состояние загрузки и ошибки через StateFlow.
 - Пишу модульные, интеграционные и UI-тесты. В [GitHub Actions](https://github.com/dlitun/RecipeComposeApp/actions/workflows/ci.yml) настроил запуск модульных тестов, Android Lint и сборку debug APK.
 
 ## Стек и инструменты
@@ -49,7 +47,7 @@
 
 ## Продуктовый дизайн в Rubetek
 
-С нуля создал в Figma и внедрил дизайн-систему Rubetek для iOS, Android и планшетов. Собрал библиотеку UI-компонентов и обновил более 5 000 макетов. Сверстал несколько экранов на Jetpack Compose и помогал Android-команде дорабатывать интерфейс.
+С нуля создал в Figma и внедрил дизайн-систему для iOS, Android и планшетов. Собрал библиотеку UI-компонентов и обновил более 5 000 макетов.
 
 <table>
   <tbody>
